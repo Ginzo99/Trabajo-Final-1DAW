@@ -1,0 +1,149 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+
+body{
+background: linear-gradient(180deg,#0b0b0b,#111,#1a1a1a);
+color:#e6e6e6;
+line-height:1.6;
+}
+
+
+header{
+background: linear-gradient(90deg,#111,#4c00ff45,#111);
+border-bottom:3px solid #0d00ff;
+text-align:center;
+padding:30px;
+}
+
+header h1{
+font-size:40px;
+letter-spacing:2px;
+color:#f0f0f0;
+text-shadow:
+0 0 10px #0018b3,
+0 0 20px #2b006b;
+}
+
+
+nav{
+background:#0d0d0d;
+text-align:center;
+padding:15px;
+border-bottom:2px solid #002fff;
+}
+
+nav a{
+color:#ddd;
+text-decoration:none;
+font-size:18px;
+padding:10px 20px;
+border-radius:6px;
+transition:0.3s;
+}
+
+nav a:hover{
+background:#0800ff;
+color:white;
+}
+
+
+main{
+max-width:1100px;
+margin:auto;
+padding:30px;
+}
+
+section{
+margin-bottom:40px;
+}
+
+
+h2{
+font-size:28px;
+margin-bottom:20px;
+color:#ffcc66;
+border-left:5px solid #1100ff;
+padding-left:10px;
+}
+
+h3{
+font-size:22px;
+margin-bottom:10px;
+color:#0800ff;
+}
+
+h4{
+margin-top:15px;
+margin-bottom:10px;
+color:#ffcc66;
+}
+
+
+.tabla{
+background:#121212;
+border:1px solid #333;
+border-radius:10px;
+padding:20px;
+}
+
+.tabla p{
+margin-bottom:8px;
+}
+
+
+.guia p{
+margin-bottom:15px;
+}
+
+
+.trofeo{
+background:#141414;
+border:1px solid #333;
+border-left:5px solid #0f00b3;
+border-radius:10px;
+padding:20px;
+margin-bottom:25px;
+transition:0.3s;
+}
+
+.trofeo:hover{
+transform:scale(1.02);
+}
+
+.trofeo p{
+margin-bottom:10px;
+}
+
+
+ul{
+margin-left:20px;
+margin-top:10px;
+}
+
+li{
+margin-bottom:5px;
+}
+
+
+strong{
+color:#ffcc66;
+}
+footer{
+background:#0b0b0b;
+border-top:3px solid #0800ff;
+text-align:center;
+padding:20px;
+margin-top:40px;
+color:#888;
+font-size:14px;
+}
+
+footer p{
+margin-bottom:5px;
+}
